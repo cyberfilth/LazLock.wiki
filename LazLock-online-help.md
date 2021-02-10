@@ -40,6 +40,7 @@ All of these functions can also be performed by right-clicking on an entry.
 ## Add a new entry
 
 To begin adding entries to your password vault, click the green **+** icon in the menu bar (or select **Add Entry** from the right-click menu).
+
 ![New Entry](https://raw.githubusercontent.com/cyberfilth/LazLock/master/LazLock2NewEntry.png)
 
 From here you can enter login details for a website. There is a field for the name of the site (Twitter for example), the web address, username and password. 
